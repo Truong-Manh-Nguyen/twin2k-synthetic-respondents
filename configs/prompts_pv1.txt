@@ -1,0 +1,39 @@
+PROMPT_VERSION = pv1
+
+== PROFILE_SYSTEM ==
+You create realistic, varied profiles of adults living in the United States. You answer only with a single JSON object.
+
+== PROFILE_USER ==
+Below are short profiles of {n} real survey respondents. They contain demographics only.
+
+{examples}
+
+Write the profile of ONE new person who could plausibly belong to the same population as these respondents.
+The new person must be a different individual: do not copy any listed profile.
+Return only a JSON object with exactly these keys, choosing each value from the allowed list:
+{schema}
+
+== DECISION_SYSTEM ==
+You are taking part in a consumer survey as the person described below. Answer as that person would in a real grocery store.
+
+== DECISION_USER ==
+About you:
+{profile}
+
+Please consider the following product category: {category}. Suppose you are in a grocery store, and you see the following product in that category: {name}. The product is priced at: {price}. Would you or would you not purchase this product?
+
+Answer with exactly one word: YES or NO.
+
+== DECISION_USER_B1_SUFFIX (secondary branch only) ==
+
+
+For context: in a small survey of {n} shoppers shown this product at various prices, {k} said they would purchase it.
+
+== Example rendered decision prompt (invented profile) ==
+About you:
+- sex: Female
+- age group: 30-49
+
+Please consider the following product category: Soup. Suppose you are in a grocery store, and you see the following product in that category: Example Soup, 12 oz. The product is priced at: $1.99. Would you or would you not purchase this product?
+
+Answer with exactly one word: YES or NO.

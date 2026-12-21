@@ -1,0 +1,636 @@
+{
+  "allowlist_overlap_with_w4_file": [],
+  "data_provenance": {
+    "repo_id": "LLM-Digital-Twin/Twin-2K-500",
+    "resolved_sha": "f883165a3026fde855dfd448e0cd16443ab257b6",
+    "revision": "f883165a3026fde855dfd448e0cd16443ab257b6"
+  },
+  "gate_open": true,
+  "identity": {
+    "cells_ok": 82320,
+    "k_equals_a4_index": 2027,
+    "persons": 2058,
+    "persons_verified": 2058
+  },
+  "joint_complete_counts": {
+    "dev_frame": 297,
+    "dev_truth": 382,
+    "test_frame": 501,
+    "test_truth": 878
+  },
+  "linkage_dev": {
+    "agree": 6790,
+    "agreement": 1.0,
+    "both_missing": 0,
+    "cells_with_unmapped_code": 0,
+    "class_counts_label": {
+      "no": 3896,
+      "yes": 2894
+    },
+    "code_map": {
+      "1": 1.0,
+      "2": 0.0
+    },
+    "code_only": 0,
+    "codes_seen": [
+      "1",
+      "2"
+    ],
+    "compared": 6790,
+    "coverage": 1.0,
+    "disagree_label_no_code_yes": 0,
+    "disagree_label_yes_code_no": 0,
+    "label_only": 0,
+    "label_unmapped": 0,
+    "n_dev_items": 10,
+    "n_dev_persons": 679,
+    "n_dev_persons_verified_identity": 679,
+    "n_expected": 6790,
+    "reasons": [],
+    "scope": "dev pids x dev items only",
+    "thresholds": {
+      "max_disagreement_rate": 0.001,
+      "min_cells": 200,
+      "min_coverage": 0.95,
+      "min_per_class": 20
+    },
+    "unmapped_codes": [],
+    "verified": true
+  },
+  "lock": "created",
+  "lock_schema": "v3-canonical-a4",
+  "obsolete_lock_renamed_unopened": null,
+  "price_conditioned_inference": "DISABLED (E2 requires independent survey evidence)",
+  "price_design": {
+    "design": "uniform over the 11 Table A4 levels (assumption A1, labelled)",
+    "sensitivity": "dev-pid empirical frequencies, one per (pid,key) (outcome-free, diagnostic)",
+    "tv_all40_max": 0.07377158923550677,
+    "tv_all40_median": 0.04719982196156465,
+    "tv_dev_products_max": 0.06311266281724184,
+    "tv_dev_products_median": 0.04672646940688177
+  },
+  "price_sensitivity": {
+    "method": "self-normalised importance reweighting of the same synthetic decisions (PROTOCOL \u00a72); no new model calls; never re-tuned; never primary",
+    "sources": {
+      "randDollarsString": {
+        "cells_conflict_excluded": 29,
+        "cells_missing_excluded": 0,
+        "cells_ok": 27131,
+        "dev_pids": 679,
+        "legacy_all_tokens_tv_dev_products_max": 0.06451612903225806,
+        "legacy_all_tokens_tv_dev_products_median": 0.04561865514715727,
+        "policy": "one per (pid,key); identical repeats once; conflicts and missing excluded; dev pids only",
+        "tv_all40_max": 0.07377158923550677,
+        "tv_all40_median": 0.04746580852775542,
+        "tv_dev_products": {
+          "3": 0.028919534074173255,
+          "6": 0.05135425046929473,
+          "11": 0.05357862226399893,
+          "15": 0.03588164412906682,
+          "16": 0.04137100013388673,
+          "17": 0.052081938679876816,
+          "20": 0.05462578658454948,
+          "21": 0.06253362022592793,
+          "26": 0.04156610351300616,
+          "35": 0.03440889007899317
+        },
+        "tv_dev_products_max": 0.06253362022592793,
+        "tv_dev_products_median": 0.046460176991150445
+      },
+      "randDollarsString_test": {
+        "cells_conflict_excluded": 24,
+        "cells_missing_excluded": 28,
+        "cells_ok": 27108,
+        "dev_pids": 679,
+        "legacy_all_tokens_tv_dev_products_max": 0.06541182752636496,
+        "legacy_all_tokens_tv_dev_products_median": 0.04568472362913928,
+        "policy": "one per (pid,key); identical repeats once; conflicts and missing excluded; dev pids only",
+        "tv_all40_max": 0.07377158923550677,
+        "tv_all40_median": 0.04719982196156465,
+        "tv_dev_products": {
+          "3": 0.028919534074173255,
+          "6": 0.05210151738955285,
+          "11": 0.05360269360269361,
+          "15": 0.03513006167873423,
+          "16": 0.04137100013388673,
+          "17": 0.052081938679876816,
+          "20": 0.05290721095743253,
+          "21": 0.06311266281724184,
+          "26": 0.040956089700550556,
+          "35": 0.03365513542504692
+        },
+        "tv_dev_products_max": 0.06311266281724184,
+        "tv_dev_products_median": 0.04672646940688177
+      }
+    }
+  },
+  "profile_decoding": {
+    "all_ok": true,
+    "codes_complete_pids": 2058,
+    "fields": {
+      "QID11": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "field": "region",
+        "label_source": "raw W1 labels export tag 'Q11' (ImportId QID11 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Northeast (PA, NY, NJ, RI, CT, MA, VT, NH, ME)",
+          "2": "Midwest (ND, SD, NE, KS, MN, IA, MO, WI, IL, MI, IN, OH)",
+          "3": "South (TX, OK, AR, LA, KY, TN, MS, AL, WV, DC, MD, DE, VA, NC, SC, GA, FL)",
+          "4": "West (WA, OR, ID, MT, WY, CA, NV, UT, CO, AZ, NM)",
+          "5": "Pacific (HI, AK)"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID11, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID12": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2"
+        ],
+        "field": "sex",
+        "label_source": "raw W1 labels export tag 'Q12' (ImportId QID12 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Male",
+          "2": "Female"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID12, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID13": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "field": "age_group",
+        "label_source": "raw W1 labels export tag 'Q13' (ImportId QID13 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "18-29",
+          "2": "30-49",
+          "3": "50-64",
+          "4": "65+"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID13, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID14": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "field": "education",
+        "label_source": "raw W1 labels export tag 'Q14' (ImportId QID14 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Less than high school",
+          "2": "High school graduate",
+          "3": "Some college, no degree",
+          "4": "Associate's degree",
+          "5": "College graduate/some postgrad",
+          "6": "Postgraduate"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID14, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID15": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "field": "race_origin",
+        "label_source": "raw W1 labels export tag 'Q15' (ImportId QID15 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "White",
+          "2": "Black",
+          "3": "Asian",
+          "4": "Hispanic",
+          "5": "Other"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID15, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID16": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2"
+        ],
+        "field": "us_citizen",
+        "label_source": "raw W1 labels export tag 'Q16' (ImportId QID16 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Yes",
+          "2": "No"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID16, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID17": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "field": "marital_status",
+        "label_source": "raw W1 labels export tag 'Q17' (ImportId QID17 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Married",
+          "2": "Living with a partner",
+          "3": "Divorced",
+          "4": "Separated",
+          "5": "Widowed",
+          "6": "Never been married"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID17, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID18": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "field": "religion",
+        "label_source": "raw W1 labels export tag 'Q18' (ImportId QID18 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Protestant",
+          "10": "Agnostic",
+          "11": "Other",
+          "12": "Nothing in particular",
+          "2": "Roman Catholic",
+          "3": "Mormon",
+          "4": "Orthodox",
+          "5": "Jewish",
+          "6": "Muslim",
+          "7": "Buddhist",
+          "8": "Hindu",
+          "9": "Atheist"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID18, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID19": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "field": "religious_attendance",
+        "label_source": "raw W1 labels export tag 'Q19' (ImportId QID19 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "More than once a week",
+          "2": "Once a week",
+          "3": "Once or twice a month",
+          "4": "A few times a year",
+          "5": "Seldom",
+          "6": "Never"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID19, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID20": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "field": "party",
+        "label_source": "raw W1 labels export tag 'Q20' (ImportId QID20 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Republican",
+          "2": "Democrat",
+          "3": "Independent",
+          "4": "Something else"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID20, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID21": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "field": "family_income",
+        "label_source": "raw W1 labels export tag 'Q21' (ImportId QID21 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Less than $30,000",
+          "2": "$30,000-$50,000",
+          "3": "$50,000-$75,000",
+          "4": "$75,000-$100,000",
+          "5": "$100,000 or more"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID21, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID22": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "field": "political_views",
+        "label_source": "raw W1 labels export tag 'Q22' (ImportId QID22 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Very conservative",
+          "2": "Conservative",
+          "3": "Moderate",
+          "4": "Liberal",
+          "5": "Very liberal"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID22, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID23": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "field": "household_size",
+        "label_source": "raw W1 labels export tag 'Q23' (ImportId QID23 confirmed)",
+        "labels_numeric_text": true,
+        "mapping": {
+          "1": "1",
+          "2": "2",
+          "3": "3",
+          "4": "4",
+          "5": "More than 4"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID23, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      },
+      "QID24": {
+        "ambiguous_codes": [],
+        "codes_consecutive_1_to_k": true,
+        "codes_seen": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "field": "employment",
+        "label_source": "raw W1 labels export tag 'Q24' (ImportId QID24 confirmed)",
+        "labels_numeric_text": false,
+        "mapping": {
+          "1": "Full-time employment",
+          "2": "Part-time employment",
+          "3": "Unemployed",
+          "4": "Self-employed",
+          "5": "Home-maker",
+          "6": "Student",
+          "7": "Retired"
+        },
+        "n_agree": 2058,
+        "n_code_missing": 0,
+        "n_code_present_label_missing": 0,
+        "n_compared": 2058,
+        "n_label_not_in_options": 0,
+        "n_label_present_code_missing": 0,
+        "n_pid_without_label_row": 0,
+        "n_pids": 2058,
+        "non_injective": false,
+        "options_source": "catalogue QuestionID=QID24, csv_columns, source=wave1_3_persona_json",
+        "reason": "",
+        "unmapped_codes": [],
+        "verdict": "OK"
+      }
+    },
+    "n_fields": 14,
+    "n_fields_ok": 14
+  },
+  "protocol": {
+    "config_protocol_sha256": null,
+    "freeze_problems": [
+      "no protocol freeze record"
+    ],
+    "freeze_record": null
+  },
+  "remap_accounting": {
+    "cells_joined": 6790,
+    "cells_missing_answer": 0,
+    "decoded_scope": "dev pids x dev items only",
+    "note": "no row is dropped for missing/conflicting price tokens (QC1 Q4)",
+    "persons_decoded": 679,
+    "persons_excluded_unverified_identity": 0,
+    "persons_in_w4": 2058
+  },
+  "test_unlocked": false
+}

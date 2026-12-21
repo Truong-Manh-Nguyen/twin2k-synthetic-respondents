@@ -1,0 +1,21 @@
+hypothesis,n,outcome
+H1 PRIMARY: tuned shrink_k vs tuned combo,3,technical failure
+H1 PRIMARY: tuned shrink_k vs tuned combo,5,no demonstrated gain
+H1 PRIMARY: tuned shrink_k vs tuned combo,10,no demonstrated gain
+H1 PRIMARY: tuned shrink_k vs tuned combo,20,no demonstrated gain
+H1 PRIMARY: tuned shrink_k vs tuned combo,50,technical failure
+H2a: tuned shrink_k vs dev-calibrated LLM,3,technical failure
+H2a: tuned shrink_k vs dev-calibrated LLM,5,no demonstrated gain
+H2a: tuned shrink_k vs dev-calibrated LLM,10,no demonstrated gain
+H2a: tuned shrink_k vs dev-calibrated LLM,20,no demonstrated gain
+H2a: tuned shrink_k vs dev-calibrated LLM,50,technical failure
+H2b: tuned shrink_k vs PPI-type correction,3,technical failure
+H2b: tuned shrink_k vs PPI-type correction,5,no demonstrated gain
+H2b: tuned shrink_k vs PPI-type correction,10,no demonstrated gain
+H2b: tuned shrink_k vs PPI-type correction,20,no demonstrated gain
+H2b: tuned shrink_k vs PPI-type correction,50,technical failure
+H3: tuned dev-prior vs tuned XGBoost prior,3,no demonstrated gain
+H3: tuned dev-prior vs tuned XGBoost prior,5,no demonstrated gain
+H3: tuned dev-prior vs tuned XGBoost prior,10,no demonstrated gain
+H3: tuned dev-prior vs tuned XGBoost prior,20,no demonstrated gain
+H3: tuned dev-prior vs tuned XGBoost prior,50,no demonstrated gain

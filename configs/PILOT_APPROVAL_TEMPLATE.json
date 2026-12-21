@@ -1,0 +1,37 @@
+{
+ "_comment": "Plain approval record (not a signature). Copy to <WORK>/data/PILOT_APPROVAL.json only when qc1_verdict and real_cpu_audit are PASS. Dev-only pilot, branch B0. Does NOT unlock test outcomes. 'decisions' = PRE-PILOT decisions only; deferred ones must be final at the protocol freeze (guard.freeze_protocol). Every field is checked strictly (guard.pilot_approval_problems): no nulls/placeholders; exact GPU model; pinned data revision; verified lock; approved model commit and bf16 verified after load.",
+ "approved_by": "",
+ "date": "YYYY-MM-DD",
+ "qc1_reviewer": "",
+ "qc1_verdict": "PENDING",
+ "real_cpu_audit": "PENDING",
+ "real_cpu_audit_zip_sha256": "<64-hex sha256 of the independently checked audit ZIP>",
+ "lock_hash": "<64-hex lock_hash from the real CPU audit SUMMARY>",
+ "data_revision": "f883165a3026fde855dfd448e0cd16443ab257b6",
+ "model_id": "Qwen/Qwen3-8B",
+ "model_revision": "<40-hex commit of Qwen/Qwen3-8B, fixed at approval>",
+ "dtype": "bfloat16",
+ "branch": "B0",
+ "gpu": "L4",
+ "decisions": {
+  "D2": "confirmed_provisional_subject_to_qc1",
+  "D4": "confirmed_provisional_subject_to_qc1",
+  "D5": "confirmed_provisional_subject_to_qc1",
+  "D6": "confirmed_provisional_subject_to_qc1",
+  "D7": "confirmed_provisional_subject_to_qc1",
+  "D8": "confirmed_provisional_subject_to_qc1",
+  "D9": "confirmed_provisional_subject_to_qc1",
+  "D10": "confirmed_provisional_subject_to_qc1",
+  "D13": "confirmed_provisional_subject_to_qc1",
+  "S2": "confirmed_provisional_subject_to_qc1"
+ },
+ "_author_note": "2026-12-18: author provisionally approved D2, D4-D10, D13 and L4 (S2), subject to independent QC1 approval.",
+ "_deferred_until_freeze": [
+  "D3",
+  "D11",
+  "D12",
+  "D14",
+  "S1",
+  "S3"
+ ]
+}

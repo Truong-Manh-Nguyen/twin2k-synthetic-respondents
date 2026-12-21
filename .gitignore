@@ -1,0 +1,19 @@
+# raw data, participant-level files, secrets, checkpoints: never in git
+data/
+scr_work/
+checkpoints/
+outputs/
+external/
+*.env
+.env
+**/split_lock.json
+UNLOCK_TEST.json
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/*.zip
+handoff/
+*.egg-info/
+dist/*_text/
+scr_cpu_audit/
+~$*

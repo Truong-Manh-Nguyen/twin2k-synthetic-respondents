@@ -1,0 +1,42 @@
+# Experiment configuration v1
+dataset:
+  repo_id: LLM-Digital-Twin/Twin-2K-500
+  revision: f883165a3026fde855dfd448e0cd16443ab257b6   # coordinator's external audit revision
+target:
+  wave: 4
+  items: "QID9_1..QID9_40 in wave4_response.csv (raw: {i}_Q295)"
+  estimand_primary: "E1 price-marginal purchase rate per product (averaged over the randomised price assignment)"
+  estimand_price_specific: "E2 DISABLED until displayed price is resolved (PROTOCOL §3)"
+split_salt: "twin2k500-scr-v1"
+split_fractions: {dev_frame: 0.15, dev_truth: 0.20, test_frame: 0.25, test_truth: 0.40}
+min_valid_per_role: 50          # outcome-blind product eligibility (non-missing answers per role)
+n_dev_products: 10
+n_test_products: 10
+price_grid_source: randDollarsString_test   # grid only (levels), never per-person price
+price_probs: uniform        # A1 (labelled assumption): uniform over the 11 Table A4 levels.
+                            # 'empirical_dev' = outcome-free dev-pid token frequencies (sensitivity only).
+                            # Truth is never filtered by missing/conflicting price tokens.
+protocol_sha256: null       # set only when the author freezes PROTOCOL.md; null => test unlock impossible
+item_identity: canonical_table_a4   # (pid, QID9_k) -> Table A4 row from rendered product TEXT only
+# No static QID->product map; no 1/2 code fallback: the code map is inferred on dev x dev or the gate stays closed.
+lock_summary_path: null
+design:
+  ns: [3, 5, 10, 20, 50]
+  reps: 30
+  K: 100
+  gens: 1            # 2 on a sub-design for the generation-variance component
+  base_seed: 20261217
+  baselines: {shrink_fixed: [0.5, 2.0], shrink_dev_k: 10.0}
+  combo_lambda_grid: [0.0, 0.05, 0.1, 0.25, 0.5, 1.0]   # chosen on dev only
+  branches: [B0]     # B1 (outcome-aware decision prompt) secondary
+pilot:
+  role: dev
+  ns: [5, 20]
+  reps: 2
+  K: 10
+  n_items: 2         # first two dev products
+models:
+  primary: {model_id: Qwen/Qwen3-8B, revision: null, dtype: bfloat16, load_in_4bit: false, enable_thinking: false,
+            temperature: 1.0, top_p: 0.95, max_new_tokens_profile: 256, max_new_tokens_decision: 4}
+  secondary: {model_id: meta-llama/Llama-3.1-8B-Instruct, gated: true,
+              fallback_if_no_access: [mistralai/Mistral-7B-Instruct-v0.3, google/gemma-2-9b-it]}
